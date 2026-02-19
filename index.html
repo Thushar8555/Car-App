@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car World</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="min-h-screen bg-sky-500">
+
+    <!-- Title -->
+    <h1 class="text-center font-bold text-3xl sm:text-4xl md:text-5xl mt-6">
+        CAR WORLD
+    </h1>
+
+    <!-- Main Section -->
+    <div class="container mx-auto px-4 mt-10">
+        <div class="flex flex-col lg:flex-row gap-8 justify-center">
+
+            <!-- Store Data -->
+            <div class="bg-white shadow-xl rounded-xl p-6 w-full lg:w-1/3">
+                <h1 class="font-bold mb-2">Car Name</h1>
+                <input id="carnames"
+                    class="border w-full bg-gray-200 p-2 rounded"
+                    type="text"
+                    placeholder="Car Brand">
+
+                <h1 class="font-bold mt-4 mb-2">Car Price</h1>
+                <input id="carprices"
+                    class="border w-full bg-gray-200 p-2 rounded"
+                    type="number"
+                    placeholder="Car Price">
+
+                <h1 class="font-bold mt-4 mb-2">Key</h1>
+                <input id="keys"
+                    class="border w-full bg-gray-200 p-2 rounded"
+                    type="number"
+                    placeholder="Key">
+
+                <div class="flex justify-center mt-6">
+                    <button onclick="storedata()"
+                        class="bg-gray-900 text-white px-6 py-2 rounded-xl">
+                        Store Data
+                    </button>
+                </div>
+            </div>
+
+            <!-- Retrieve Data -->
+            <div class="bg-white shadow-xl rounded-xl p-6 w-full lg:w-1/3">
+                <h1 class="font-bold mb-2">Retrieve Key</h1>
+                <input id="retrivedatas"
+                    class="border w-full bg-gray-200 p-2 rounded"
+                    type="text"
+                    placeholder="Enter Key to Retrieve item">
+
+                <div class="flex justify-center mt-6">
+                    <button onclick="retrivedata()"
+                        class="bg-gray-900 text-white px-6 py-2 rounded-xl">
+                        Retrieve Data
+                    </button>
+                </div>
+
+                <h1 id="result" class="mt-4 font-semibold text-center"></h1>
+            </div>
+
+            <!-- Remove Data -->
+            <div class="bg-white shadow-xl rounded-xl p-6 w-full lg:w-1/3">
+                <h1 class="font-bold mb-2">Remove Data</h1>
+                <input id="remove"
+                    class="border w-full bg-gray-200 p-2 rounded"
+                    type="text"
+                    placeholder="Enter Key to Remove item">
+
+                <div class="flex justify-center mt-6">
+                    <button onclick="removedata()"
+                        class="bg-gray-900 text-white px-6 py-2 rounded-xl">
+                        Remove Data
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Clear All -->
+    <div class="flex justify-center mt-10 px-4">
+        <button onclick="clearbutton()"
+            class="w-full max-w-4xl bg-white font-bold p-3 rounded-xl shadow-xl">
+            Clear All Records
+        </button>
+    </div>
+
+</body>
+</html>
+
+        
+
+           
+        
+    
+</body>
+<script src="./carweb.js"></script>
+</html>
+
